@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Position Size Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Position Size Calculator</h1>
+    <label>Account Balance ($)
+        <input type="number" id="balance" value="1000">
+    </label>
+    <label>Risk per Trade (%)
+        <input type="number" id="risk" value="1" step="0.1">
+    </label>
+    <label>Stop Loss (%)
+        <input type="number" id="stopLoss" value="2" step="0.1">
+    </label>
+    <label>Risk-to-Reward Ratio
+        <input type="number" id="rr" value="2" step="0.1">
+    </label>
+    <label>Leverage
+        <input type="number" id="leverage" value="10" step="0.1">
+    </label>
+
+    <div class="output">
+        <p><strong>Position Size ($):</strong> <span id="posSize">0</span></p>
+        <p><strong>Margin Required ($):</strong> <span id="margin">0</span></p>
+        <p><strong>Stop Loss ($):</strong> <span id="slDollar">0</span> (<span id="slPercent">0</span>%)</p>
+        <p><strong>Take Profit ($):</strong> <span id="tpDollar">0</span> (<span id="tpPercent">0</span>%)</p>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
